@@ -1,4 +1,4 @@
-# 🌐 Social Network Simulator
+# 🌐 ConnectSphere – Graph-Based Social Networking Platform
 
 A feature-rich, high-performance console-based social media application implemented in **C++** using fundamental **Data Structures and Algorithms (DSA)**. This simulator replicates core functionalities of modern platforms—such as user authentication, post feeds, social graphing, friend recommendation systems, notifications, and profile searches—backed by custom-designed data representations.
 
